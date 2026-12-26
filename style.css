@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  font-family: "Rubik", sans-serif;
+  color: #1b2b2a;
+  background-color: #fffaf0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 60px;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+}
+
+nav a {
+  color: #1b2b2a;
+  text-decoration: none;
+  margin-left: 32px;
+}
+
+.hero {
+  height: 400px;
+  padding: 60px;
+  background-image: url("hero-background.svg");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero h1 {
+  font-size: 60px;
+  margin: 0;
+}
+
+.hero p {
+  font-size: 21px;
+  width: 470px;
+}
+
+.button {
+  display: inline-block;
+  padding: 16px 28px;
+  color: white;
+  background-color: #c8401a;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.button:hover {
+  background-color: #a03015;
+}
+
+section {
+  padding: 40px 60px 60px;
+}
+
+h2 {
+  font-size: 36px;
+}
+
+.cards {
+  display: flex;
+  gap: 28px;
+}
+
+.card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  background-color: white;
+  border: 2px solid #1b2b2a;
+  border-radius: 12px;
+}
+
+.card h3 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.card p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.card .price {
+  font-size: 30px;
+  font-weight: 800;
+  color: #c8401a;
+  margin: auto 0 0;
+}
+
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  color: #fffaf0;
+  background-color: #1f3d3a;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    height: 530px;
+    padding: 40px 24px;
+    background-color: #f9d9a0;
+    background-size: 900px;
+    background-position: 89% bottom;
+    background-repeat: no-repeat;
+   
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .hero p {
+    width: auto;
+  }
+    header, section, footer {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  nav a {
+    margin-left: 12px;
+  }
+
+  footer {
+    flex-direction: column;
+  }
+}
